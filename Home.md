@@ -1,3 +1,9 @@
 Welcome to the notes wiki!
 
-[[Go ||Go Articles]]
+
+Topics
+
+* [[Go ||Go Articles]]
+* [[Consul|consul]]
+* [[IRC|irc]]
+* [[Markdown|markdown]]
