@@ -23,8 +23,8 @@ Because of the nature of Raft's replication, performance is sensitive to network
 
 ## Gossip
 
-Serf LAN Gossip Pool - All Agents
-Serf WAN Gossip Pool - All Servers
+* Serf LAN Gossip Pool - All Agents
+* Serf WAN Gossip Pool - All Servers
 
 ### LAN [Gossip Pool](https://www.consul.io/docs/internals/gossip.html) 
 
