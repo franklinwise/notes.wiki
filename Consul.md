@@ -48,6 +48,8 @@ The WAN pool is globally unique, as all servers should participate in the WAN po
 
 # Clients
 
+Clients listen on DNS, HTTP, RPC by default on 127.0.0.1
+
 Throw Away Example - Start a client (172.20.20.11), joined to an existing server (172.20.20.10)
 
 ```sh
