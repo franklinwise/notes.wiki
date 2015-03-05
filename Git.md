@@ -1,3 +1,7 @@
+# Good Reference Pages
+
+* http://gitref.org/basic/
+
 # Tree, Index, Working Tree - rm & add
 from [git rm cached vs git reset hard](http://stackoverflow.com/questions/5798930/git-rm-cached-x-vs-git-reset-head-x)
 
