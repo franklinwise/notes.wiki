@@ -1,5 +1,6 @@
 # Tree, Index, Working Tree - rm & add
 from [git rm cached vs git reset hard](http://stackoverflow.com/questions/5798930/git-rm-cached-x-vs-git-reset-head-x)
+
 There are three places where a file, say, can be - the tree, the index and the working copy. When you just add a file to a folder, you are adding it to the working copy.
 
 When you do something like git add file you add it to the index. And when you commit it, you add it to the tree as well.
