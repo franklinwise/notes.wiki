@@ -68,13 +68,13 @@ page down:
 
 so you want to copy a word, combine the cut, copy, delete command with a navigation command:
 
-yw - yank word 
-dw - delete word
+* yw - yank word 
+* dw - delete word
 
 ### common shortcuts 
 
-yy - yank whole line
-dd - delete whole line
-[shift]d - delete the rest of the line from the cursor
-[shift]y - yank the rest of line from the cursor 
+* yy - yank whole line
+* dd - delete whole line
+* [shift]d - delete the rest of the line from the cursor
+* [shift]y - yank the rest of line from the cursor 
 
