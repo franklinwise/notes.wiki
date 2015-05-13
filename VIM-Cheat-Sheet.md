@@ -9,7 +9,7 @@ To save. Hit escape (one or more times) then type :w
 **Command Mode** - hit escape one or more times and you'll get here
 
 Special Commands - typing the following characters enable some special command modes
-* : - execute a vi command, it's like the tool bar for vi.  so to save you type :w (write) and to quit :question: 
+* : - execute a vi command, it's like the tool bar for vi.  so to save you type :w (write) and to quit :q  
 * / - find - odd regex syntax for vi unless you type /\v 
 * %s/ - substitute (find replace) %s/findexp/replacexp/gI where g is the whole doc and capital I is case sensitive and lower i is case insensitive
 * ! - run whatever follows on the shell 
