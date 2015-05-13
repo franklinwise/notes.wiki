@@ -4,7 +4,7 @@ Too exit out of VIM. Hit escape (one or more times) then type :q
 
 To save. Hit escape (one or more times) then type :w 
 
-THREE MODES!!!
+## THREE MODES!!!
 
 **Command Mode** - hit escape one or more times and you'll get here
 
