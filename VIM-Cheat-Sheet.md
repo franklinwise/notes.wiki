@@ -19,7 +19,7 @@ Special Commands - typing the following characters enable some special command m
 * o - open
 * a - append 
 
-**Visual Mode* - hit v and then move around and it'll select text like you would with click and drag on the mouse. Whatever is selected can be copied, replaced, cut, deleted by typing the corresponding 'command' key (i.e. x for cut)
+**Visual Mode** - hit v and then move around and it'll select text like you would with click and drag on the mouse. Whatever is selected can be copied, replaced, cut, deleted by typing the corresponding 'command' key (i.e. x for cut)
 
 ## Moving Around (in command mode)
 
