@@ -7,3 +7,4 @@ Topics
 * [[Consul|consul]]
 * [[IRC|irc]]
 * [[Markdown|markdown]]
+* [[Kibana|kibana]]
