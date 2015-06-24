@@ -29,7 +29,7 @@ one letter at a time:
 * k - up
 
 * h - left
-* k - right
+* l - right
 
 one word at a time:
 
