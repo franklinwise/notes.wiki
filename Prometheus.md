@@ -42,6 +42,7 @@ cpu  74608   2520   24433   1117073   6176   4054  0        0      0      0
 * CPU_Percentage=((Total-PrevTotal)-(Idle-PrevIdle))/(Total-PrevTotal)
 
 ## Disk
+http://www.xaprb.com/blog/2010/01/09/how-linux-iostat-computes-its-results/
 
 https://en.wikipedia.org/wiki/Df_(Unix)
 
@@ -58,3 +59,24 @@ Disk Percent Used - is off from what df returns because of how df calculates. sp
 ```
 100 * (1 - (node_filesystem_files_free{filesystem="/"} / node_filesystem_files{filesystem="/"}))
 ```
+
+
+### Disk Queue Length
+
+```
+node_disk_io_now{device="xvda"}
+```
+
+https://www.kernel.org/doc/Documentation/iostats.txt
+
+No. of I/Os currently in progress - The only field that should go to zero. Incremented as requests are given to appropriate struct request_queue and decremented as they finish.
+
+### Disk weighted i/o milliseconds
+
+weighted # of milliseconds spent doing I/Os
+    
+This field is incremented at each I/O start, I/O completion, I/O
+    merge, or read of these stats by the number of I/Os in progress
+    (field 9) times the number of milliseconds spent doing I/O since the
+    last update of this field.  This can provide an easy measure of both
+    I/O completion time and the backlog that may be accumulating.
