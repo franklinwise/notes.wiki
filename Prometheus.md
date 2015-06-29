@@ -40,3 +40,12 @@ cpu  74608   2520   24433   1117073   6176   4054  0        0      0      0
 * PrevTotal=PrevIdle+PrevNonIdle
 * Total=Idle+NonIdle
 * CPU_Percentage=((Total-PrevTotal)-(Idle-PrevIdle))/(Total-PrevTotal)
+
+## Disk
+
+https://en.wikipedia.org/wiki/Df_(Unix)
+
+Disk Percent Used - is off from what df returns because of how df calculates. <space used> / (<space used>+ <space free>) However, we don't have "space used" from prometheus (free, avail, size).
+```
+100 *(1 - (node_filesystem_free{ filesystem="/"}  / node_filesystem_size{ filesystem="/"}) ) 
+```
