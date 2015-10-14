@@ -23,7 +23,9 @@ Technology Executive, Software Engineer and Business Owner specializing in large
 *	Distributed Computing, Frameworks, Micro-Services
 *	Simple, Effective, Efficient
 
-
+### Open Source
+* github.com/gotansible
+* https://galaxy.ansible.com/list#/users/13458
 
 
 ## Experience
@@ -213,6 +215,5 @@ Landmark Education
 Landmark Education
 
 * Participated in training program around leading a small project. Two years later I coached this same course.  
-
 
 
