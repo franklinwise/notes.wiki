@@ -28,6 +28,18 @@ Technology Executive, Software Engineer and Business Owner specializing in large
 * [Galaxy](https://galaxy.ansible.com/list#/users/13458)
 
 
+## Awards, Accomplishments & Patents
+
+*	Letters of Commendation: George Bush Sr. (US President), William Sessions (FBI, Director), George Tenet (CIA, Director)
+*	Los Angeles Mayor’s Certificate of Achievement – Tom Bradley
+*	The Secretary of Defense Certificate of Achievement – Dick Cheney
+*	Eagle Scout – Boy Scouts of America
+*	Entered College at 15 (skipped 2 grades, Jr. and Sr. years of High School)
+*	Award of Contribution – University Children’s Center
+*	Black Belt – Aikido
+*	Performing Salsa Dancer – San Francisco, Palm Springs, Las Vegas, Los Angeles
+*	Patent - http://www.google.com/patents/US8776097
+
 ## Experience
 
 ### Krave IO, LLC: Founder
@@ -117,17 +129,7 @@ Summary:  Contributed to network topology simulations, projection and the design
 
 **Summary**:  Designed and implemented a computer based purchase order, invoice, accounting and inventory control system using Microsoft Access. Performed as the network administrator for a mixed Mac and Windows based environment with Windows NT Server 4.0 and Microsoft Exchange 5.5.
 
-## Awards, Accomplishments & Patents
 
-*	Letters of Commendation: George Bush Sr. (US President), William Sessions (FBI, Director), George Tenet (CIA, Director)
-*	Los Angeles Mayor’s Certificate of Achievement – Tom Bradley
-*	The Secretary of Defense Certificate of Achievement – Dick Cheney
-*	Eagle Scout – Boy Scouts of America
-*	Entered College at 15 (skipped 2 grades, Jr. and Sr. years of High School)
-*	Award of Contribution – University Children’s Center
-*	Black Belt – Aikido
-*	Performing Salsa Dancer – San Francisco, Palm Springs, Las Vegas, Los Angeles
-*	Patent - http://www.google.com/patents/US8776097
 
 ## Education
 
