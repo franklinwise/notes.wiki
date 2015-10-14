@@ -25,7 +25,7 @@ Technology Executive, Software Engineer and Business Owner specializing in large
 
 ### Open Source
 * github.com/gotansible
-* https://galaxy.ansible.com/list#/users/13458
+* [Galaxy](https://galaxy.ansible.com/list#/users/13458)
 
 
 ## Experience
