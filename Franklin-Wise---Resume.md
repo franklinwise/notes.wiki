@@ -31,11 +31,11 @@ Technology Executive, Software Engineer and Business Owner specializing in large
 ## Awards, Accomplishments & Patents
 
 *	Letters of Commendation: George Bush Sr. (US President), William Sessions (FBI, Director), George Tenet (CIA, Director)
+*	Patent - http://www.google.com/patents/US8776097
 *	Los Angeles Mayor’s Certificate of Achievement – Tom Bradley
 *	The Secretary of Defense Certificate of Achievement – Dick Cheney
 *	Eagle Scout – Boy Scouts of America
 *	Entered College at 15 (skipped 2 grades, Jr. and Sr. years of High School)
-*	Patent - http://www.google.com/patents/US8776097
 *	Award of Contribution – University Children’s Center
 *	Black Belt – Aikido
 *	Performing Salsa Dancer – San Francisco, Palm Springs, Las Vegas, Los Angeles
