@@ -121,11 +121,11 @@ My DISC results: https://www.123test.com/disc-personality-test/id=f11f7297639549
 * Daring
 * Inspired
 
-** Postive reactions others may have toward me **
+**Positive reactions others may have toward me**
 
 Many people will find your progressive thoughts and vivid imagination attractive.
 
-** Negative reactions others may have towards me **
+**Negative reactions others may have towards me**
 
 Those content with convention may be threatened by your adventurous mind and criticize your intellectual exploration.
 
@@ -137,13 +137,13 @@ Those content with convention may be threatened by your adventurous mind and cri
 * Reliable
 * Solid
 
-** Postive reactions others may have toward me **
+**Positive reactions others may have toward me**
 Many will strive to emulate your balanced life and turn to you for advice on how to achieve it.
 
-** Negative reactions others may have towards me **
+**Negative reactions others may have towards me**
 Some people may think you're uncommitted. Others may think you're too rigid. A third set may envy your balance.
 
-### Extraversion: Sometimes Outgoing, Sometimes Reserved
+### Extroversion: Sometimes Outgoing, Sometimes Reserved
 
 * Moderate
 * Amiable
@@ -151,11 +151,11 @@ Some people may think you're uncommitted. Others may think you're too rigid. A t
 * Pleasant
 * Poised
 
-** Postive reactions others may have toward me **
+**Positive reactions others may have toward me**
 
 Most people will appreciate your willingness to engage, as well as to sit back and let others take the spotlight.
 
-** Negative reactions others may have towards me **
+**Negative reactions others may have towards me**
 
 Extroverts may find you too laid-back and wallflowers may think you're too much. Others may be envious of your balance.
 
@@ -167,11 +167,11 @@ Extroverts may find you too laid-back and wallflowers may think you're too much.
 * Frank
 * Discerning
 
-** Postive reactions others may have toward me **
+**Positive reactions others may have toward me**
 
 Even when people don't agree with you, they are likely to admire your frankness and conviction.
 
-** Negative reactions others may have towards me **
+**Negative reactions others may have towards me**
 
 Some people may think you completely lack compassion. Others may find you selfish and fearful of intimacy.
 
@@ -183,9 +183,10 @@ Some people may think you completely lack compassion. Others may find you selfis
 * Detached
 * Tranquil
 
-** Postive reactions others may have toward me **
+**Postive reactions others may have toward me**
 You're the steady rock people turn to. You make people feel comfortable, no matter what they're going through.
 
-** Negative reactions others may have towards me **
+**Negative reactions others may have towards me**
 
 Some of your friends might find you less passionate, as if you don't feel things as deeply as they do.
+
