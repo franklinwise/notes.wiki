@@ -70,7 +70,7 @@ If there's anything **ENTJs** love, it's a good challenge, big or small, and the
 
 ## DISC - 2015
 
-![DISC Visual](../img/disc.png)
+![DISC Visual](https://raw.githubusercontent.com/franklinwise/notes/master/img/disc.png)
 
 My DISC results: https://www.123test.com/disc-personality-test/id=f11f7297639549f02013
 
