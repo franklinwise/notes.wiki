@@ -51,13 +51,13 @@ Disk Percent Used - is off from what df returns because of how df calculates. sp
 ### % Disk Used
 
 ```
-100 *(1 - (node_filesystem_free{ filesystem="/"}  / node_filesystem_size{ filesystem="/"}) ) 
+100 *(1 - (node_filesystem_free{ mountpoint="/"}  / node_filesystem_size{ mountpoint="/"}) ) 
 ```
 
 ### % iNodes used
 
 ```
-100 * (1 - (node_filesystem_files_free{filesystem="/"} / node_filesystem_files{filesystem="/"}))
+100 * (1 - (node_filesystem_files_free{mountpoint="/"} / node_filesystem_files{mountpoint="/"}))
 ```
 
 
